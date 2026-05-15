@@ -1,0 +1,7 @@
+interface:
+  display_name: "Huawei AppGallery Intro Images"
+  short_description: "Make AppGallery 1080x1920 screenshots"
+  default_prompt: "Use $huawei-appgallery-intro-images to turn these app screenshots into localized 1080x1920 Huawei AppGallery introduction images."
+
+policy:
+  allow_implicit_invocation: true
